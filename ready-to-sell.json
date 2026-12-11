@@ -1,25 +1,18 @@
+
 {
   "signs": [
     {
       "id": "chiefs-red-gold-glitter",
       "name": "Red Chiefs Welcome Sign - Gold Glitter",
-      "price": 95,
+      "price": 75,
       "description": "Red wooden Chiefs welcome sign with gold glitter lettering.",
       "image": "ready-signs/red-chiefs-glitter.jpg",
       "available": true
     },
     {
-      "id": "chiefs-burnt-wood-red-glitter",
-      "name": "Burnt-Wood Chiefs Welcome Sign - Red Glitter",
-      "price": 85,
-      "description": "Burnt-wood Chiefs welcome sign with red glitter lettering.",
-      "image": "ready-signs/burnt-wood-chiefs-glitter.jpg",
-      "available": true
-    },
-    {
       "id": "kansas-jayhawks-welcome-sign",
       "name": "Kansas Jayhawks Welcome Sign",
-      "price": 85,
+      "price": 75,
       "description": "Handcrafted Kansas Jayhawks welcome sign. Three available.",
       "image": "ready-signs/kansas-jayhawks-welcome-sign.jpg",
       "available": true,
